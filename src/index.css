@@ -1,0 +1,52 @@
+/* index.css */
+@import "tailwindcss";
+
+/* Smooth transition */
+* {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s;
+}
+
+/* Default (light) */
+:root {
+  --bg: #ffffff;
+  --text: #0f172a;
+  --primary: #2563eb;
+  --card: #f8fafc;
+  --border: #e2e8f0;
+}
+
+/* Dark */
+.theme-dark {
+  --bg: #020617;
+  --text: #e2e8f0;
+  --primary: #60a5fa;
+  --card: #0f172a;
+  --border: #1e293b;
+}
+
+/* Purple */
+.theme-purple {
+  --bg: #581c87;
+  --text: #f5f3ff;
+  --primary: #c084fc;
+  --card: #6b21a8;
+  --border: #9333ea;
+}
+
+/* Orange */
+.theme-orange {
+  --bg: #9a3412;
+  --text: #fff7ed;
+  --primary: #fb923c;
+  --card: #c2410c;
+  --border: #ea580c;
+}
+
+/* Tailwind utilities */
+@layer utilities {
+  .bg-theme { background: var(--bg); }
+  .text-theme { color: var(--text); }
+  .bg-card { background: var(--card); }
+  .border-theme { border-color: var(--border); }
+  .bg-primary { background: var(--primary); }
+}
